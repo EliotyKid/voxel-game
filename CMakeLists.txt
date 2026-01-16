@@ -9,6 +9,13 @@ set(CMAKE_CXX_STANDARD 17)
 add_executable(Game
     src/main.cpp
     src/glad.c
+    src/Shader.cpp
+    src/Chunk.cpp
+    src/BlockManager.cpp
+    src/Game.cpp
+    src/Player.cpp
+    src/Model.cpp
+    src/Mesh.cpp
 )
 
 # Headers (glad / GLFW / KHR)
@@ -27,4 +34,5 @@ target_link_libraries(Game PRIVATE
     opengl32
     gdi32
     user32
+    assimp
 )
